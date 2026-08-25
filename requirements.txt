@@ -1,0 +1,12 @@
+# requirements.txt
+qiskit==1.2.0
+qiskit-optimization==0.6.1
+qiskit-aer==0.15.1
+cirq==1.4.1
+pennylane==0.38.0
+amazon-braket-sdk==1.88.1
+qutip==5.0.4
+numpy==1.26.4
+matplotlib==3.9.0
+networkx==3.3
+scipy==1.14.0

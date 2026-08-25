@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.env
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+
+# OS specific files
+Thumbs.db
+.DS_Store
+
+# Temporary results data (optional - include if you want to keep repo clean)
+# results/data/*.json
